@@ -28,5 +28,12 @@
   "recognitionPhotos": [
     "/recognition/recognition-1.jpeg",
     "/recognition/recognition-2.jpeg"
+  ],
+  "nexoraPhotos": [
+    "/achievements/nexora/nex1.jpg",
+    "/achievements/nexora/nex2.jpg",
+    "/achievements/nexora/nex3.jpg",
+    "/achievements/nexora/nex4.jpg",
+    "/achievements/nexora/nex5.jpg"
   ]
 }

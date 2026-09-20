@@ -13,6 +13,7 @@ const {
   achievementFourPhotos,
   achievementFivePhotos,
   recognitionPhotos,
+  nexoraPhotos,
 } = photos;
 
 const heroSummaryText =
@@ -27,6 +28,7 @@ function App() {
   const [achievementFourPhoto, setAchievementFourPhoto] = useState(0);
   const [achievementFivePhoto, setAchievementFivePhoto] = useState(0);
   const [recognitionPhoto, setRecognitionPhoto] = useState(0);
+  const [nexoraPhoto, setNexoraPhoto] = useState(0);
   const cursor = useRef(null);
 
   useEffect(() => {
@@ -45,6 +47,11 @@ function App() {
 
   useEffect(() => {
     const t = setInterval(() => setGenesysPhoto((c) => (c + 1) % genesysPhotos.length), 6000);
+    return () => clearInterval(t);
+  }, []);
+
+  useEffect(() => {
+    const t = setInterval(() => setNexoraPhoto((c) => (c + 1) % nexoraPhotos.length), 6000);
     return () => clearInterval(t);
   }, []);
 
@@ -357,7 +364,7 @@ function App() {
                     </div>
                     <h3>{achievement.title}</h3>
                     <p className="achievement__meta">{achievement.meta}</p>
-                    <p className="achievement__summary">{achievement.summary}</p>
+                    <p className="achievement__summary" dangerouslySetInnerHTML={{ __html: achievement.summary }}></p>
                   </div>
 
                   {index === 0 ? (
@@ -393,6 +400,13 @@ function App() {
                       activePhoto={achievementFivePhoto}
                       onChange={setAchievementFivePhoto}
                       variant="achievement-five"
+                    />
+                  ) : index === 5 ? (
+                    <AchievementCarousel
+                      photos={nexoraPhotos}
+                      activePhoto={nexoraPhoto}
+                      onChange={setNexoraPhoto}
+                      variant="nexora"
                     />
                   ) : (
                     <div className="achievement__media">
