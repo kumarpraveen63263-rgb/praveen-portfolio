@@ -200,8 +200,8 @@ function App() {
             </div>
 
             <div className="experience-left">
-              <span className="label">May 2026 – Present</span>
-              <h2>Mobile App<br /><em>Developer Intern</em></h2>
+              <span className="label">May 2026 – Aug 2026</span>
+              <h2>App Development<br /><em>Intern</em></h2>
               <p style={{ color: 'var(--ink)', fontWeight: 500, marginTop: 'var(--s2)' }}>
                 <a href="https://finalorigen.vercel.app/" target="_blank" rel="noreferrer" style={{ textDecoration: 'underline' }}>
                   ORIGEN — Where Future Begins
@@ -213,12 +213,13 @@ function App() {
 
             <div className="experience-right">
               <p style={{ fontSize: '17px', lineHeight: 1.8, marginBottom: '24px' }}>
-                Developing a full-featured <mark className="story-highlight">mobile ticket booking application</mark> supporting movies, events, theatres, and metro ticketing. Contributing to application architecture, <mark className="story-highlight">scalable feature development</mark>, intuitive user experiences, and <mark className="story-highlight">cross-functional collaboration</mark> within an <mark className="story-highlight">Agile development environment</mark>.
+                Developed a Flutter-based <mark className="story-highlight">mobile ticket booking application</mark> supporting movies, events, and metro ticketing. Implemented reusable UI, navigation, seat selection, booking confirmation, and <mark className="story-highlight">QR-code digital tickets</mark>. Contributed to <mark className="story-highlight">application architecture</mark>, state management, user profiles, offers, metro route features, and ticket analytics within an <mark className="story-highlight">Agile development environment</mark>.
               </p>
               <div className="project-spread__tags" style={{ marginBottom: 0 }}>
+                <span className="project-spread__tag">Flutter</span>
+                <span className="project-spread__tag">Dart</span>
                 <span className="project-spread__tag">Application Architecture</span>
                 <span className="project-spread__tag">UI/UX Design</span>
-                <span className="project-spread__tag">Feature Development</span>
                 <span className="project-spread__tag">Agile Development</span>
                 <span className="project-spread__tag">Product Engineering</span>
               </div>
@@ -477,31 +478,37 @@ function App() {
                   <img src="/credly-logo.png" alt="Credly by Pearson" loading="lazy" decoding="async" />
                 </a>
                 <div className="certification-showcase__count">
-                  <strong>16</strong>
+                  <strong>16+</strong>
                   <span>Skill Builder</span>
                 </div>
               </div>
-
+              <p style={{ color: 'var(--muted)', fontSize: '15px', lineHeight: 1.7, marginTop: 'var(--s4)', maxWidth: '44ch' }}>
+                Completed 16+ certification courses covering Cloud Computing, Artificial Intelligence, Machine Learning, Generative AI, Security, and Data Analytics.
+              </p>
             </div>
 
             <div className="certifications__summary">
-              <span className="label">Skills</span>
+              <span className="label">Technical Skills</span>
               <div className="skills-builder-list">
                 <div className="skills-builder-row">
-                  <strong>Languages</strong>
-                  <span>Python, Java, C++, Dart</span>
+                  <strong>Programming</strong>
+                  <span>Java, Dart, Python</span>
                 </div>
                 <div className="skills-builder-row">
-                  <strong>Tools/Frameworks</strong>
-                  <span>Flutter, REST APIs, Git, MQTT</span>
+                  <strong>AI &amp; Machine Learning</strong>
+                  <span>Model Training, Data Analysis, Algorithms, Data Processing</span>
+                </div>
+                <div className="skills-builder-row">
+                  <strong>Frameworks &amp; Tools</strong>
+                  <span>Flutter, REST APIs, Git, Collab, Claude, Manus</span>
                 </div>
                 <div className="skills-builder-row">
                   <strong>Databases</strong>
                   <span>PostgreSQL, MySQL</span>
                 </div>
                 <div className="skills-builder-row">
-                  <strong>Other Skills</strong>
-                  <span>Machine Learning, IoT, Power Electronics, Data Analysis, Japanese (N5)</span>
+                  <strong>Languages</strong>
+                  <span>English, Tamil, Japanese (JLPT N5)</span>
                 </div>
               </div>
             </div>
