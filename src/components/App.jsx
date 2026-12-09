@@ -99,18 +99,6 @@ function App() {
     return () => observer.disconnect();
   }, []);
 
-  const handleContactSubmit = (event) => {
-    event.preventDefault();
-    const form = event.currentTarget;
-    const data = new FormData(form);
-    const visitorEmail = String(data.get('visitorEmail') || '');
-    const request = String(data.get('request') || '');
-    const message = String(data.get('message') || '');
-    const subject = request || 'Portfolio enquiry';
-    const body = `Visitor email: ${visitorEmail}\n\nWhat they need: ${request}\n\nMessage:\n${message}`;
-    window.location.href = `mailto:kumarpraveen63263@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-  };
-
   return (
     <div className="site-shell">
       <div className="cursor" ref={cursor} />
@@ -560,25 +548,20 @@ function App() {
               </p>
             </div>
 
-            <form className="contact__form" onSubmit={handleContactSubmit}>
-              <div className="contact__form-intro">
-                <span className="label">Start a conversation</span>
-                <p>Tell me your email, what you need, and how I can help.</p>
+            <div className="contact__card">
+              <div className="contact__card-eyebrow">
+                <span className="label">Contact</span>
+                <span className="contact__card-rule" aria-hidden="true" />
               </div>
-              <label className="contact__field">
-                <span className="label">Your email</span>
-                <input type="email" name="visitorEmail" placeholder="you@example.com" required />
-              </label>
-              <label className="contact__field">
-                <span className="label">What do you need?</span>
-                <input type="text" name="request" required />
-              </label>
-              <label className="contact__field">
-                <span className="label">Message</span>
-                <textarea name="message" rows="4" placeholder="Share the details of your request." required />
-              </label>
-              <button className="project-button contact__submit" type="submit">Send request <Arrow /></button>
-            </form>
+              <h3 className="contact__card-title">GET IN TOUCH</h3>
+              <nav className="contact__card-links" aria-label="Direct contact links">
+                <a href="mailto:kumarpraveen63263@gmail.com">Email</a>
+                <a href="https://github.com/kumarpraveen63263-rgb" target="_blank" rel="noreferrer">GitHub</a>
+                <a href="https://www.linkedin.com/in/prvn" target="_blank" rel="noreferrer">LinkedIn</a>
+                <a href="https://leetcode.com/u/praveen89/" target="_blank" rel="noreferrer">LeetCode</a>
+                <a href="/resume.pdf" download>Resume</a>
+              </nav>
+            </div>
           </div>
         </section>
 
