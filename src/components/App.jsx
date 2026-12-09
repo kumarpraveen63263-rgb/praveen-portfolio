@@ -17,7 +17,7 @@ const {
 } = photos;
 
 const heroSummaryText =
-  'I specialize in Application Development, Artificial Intelligence, Machine Learning, IoT, Embedded Systems, and Java, engineering innovative products that bridge software, hardware, and real-world impact.';
+  'I build mobile and web apps, then connect them with IoT hardware to solve real-world problems. My projects bring together application development, embedded systems, and practical engineering.';
 
 function App() {
   const [menuOpen, setMenuOpen]         = useState(false);
