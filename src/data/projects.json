@@ -43,5 +43,22 @@
     "videoSrc": "/project-3/foodbridge-demo.mp4",
     "orientation": "portrait",
     "reverse": false
+  },
+  {
+    "number": "04",
+    "title": "Transformer Health Command — Web & Mobile Grid Dispatch",
+    "story": "A centralized smart-grid monitoring and maintenance platform built for Electricity Board operations and field technicians. It combines a live GIS control-room web dashboard and ESP32 MQTT telemetry with a Flutter lineman mobile app, syncing fault alerts, GPS navigation, inspection logs, and ticket status in real time.",
+    "highlights": ["GIS control-room web dashboard", "ESP32 MQTT telemetry", "Flutter lineman mobile app", "real time"],
+    "techs": ["React", "TypeScript", "Flutter", "Dart", "Node.js", "Express", "MQTT", "Leaflet", "SSE", "REST APIs"],
+    "github": "https://github.com/kumarpraveen63263-rgb/ElectricityDashboard",
+    "caseStudy": "#project-04",
+    "caseStudyKey": "transformer-health-command",
+    "videoSrc": "/Project-4/web dashboard for the Eb office .mp4",
+    "videoLabel": "Web Dashboard",
+    "orientation": "landscape",
+    "secondaryVideoSrc": "/Project-4/mobile applicatin fot the line man .mp4",
+    "secondaryVideoLabel": "Lineman Mobile App",
+    "secondaryOrientation": "portrait",
+    "reverse": true
   }
 ]

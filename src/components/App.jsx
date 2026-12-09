@@ -479,20 +479,24 @@ function App() {
               <span className="label">Technical Skills</span>
               <div className="skills-builder-list">
                 <div className="skills-builder-row">
-                  <strong>Programming</strong>
+                  <strong>Programming Languages</strong>
                   <span>Java, Dart, Python</span>
                 </div>
                 <div className="skills-builder-row">
-                  <strong>AI &amp; Machine Learning</strong>
-                  <span>Model Training, Data Analysis, Algorithms, Data Processing</span>
+                  <strong>Frontend &amp; Mobile</strong>
+                  <span>Flutter, React.js, Next.js, Riverpod, GoRouter</span>
                 </div>
                 <div className="skills-builder-row">
-                  <strong>Frameworks &amp; Tools</strong>
-                  <span>Flutter, REST APIs, Git, Collab, Claude, Manus</span>
+                  <strong>Backend &amp; Databases</strong>
+                  <span>Node.js, FastAPI, REST APIs, Firebase</span>
                 </div>
                 <div className="skills-builder-row">
-                  <strong>Databases</strong>
-                  <span>PostgreSQL, MySQL</span>
+                  <strong>Tools</strong>
+                  <span>Git, GitHub, Google Colab</span>
+                </div>
+                <div className="skills-builder-row">
+                  <strong>Hardware</strong>
+                  <span>Embedded Systems, IoT, PCB Design (Basics)</span>
                 </div>
                 <div className="skills-builder-row">
                   <strong>Languages</strong>

@@ -28,5 +28,15 @@
     "contribution": "I contributed to the mobile application experience, Flutter and Dart implementation, API integration, and the use of intelligent ideas to make the redistribution workflow more practical.",
     "outcome": "Food Bridge secured second place at TechHacks 2.0, an international hackathon hosted by SRM Ramapuram at Genesys, Infocity.",
     "stack": ["Flutter", "Dart", "Machine Learning", "REST APIs"]
+  },
+  "transformer-health-command": {
+    "label": "04 / WEB + MOBILE + IoT",
+    "title": "Transformer Health Command — Web & Mobile Grid Dispatch",
+    "intro": "A connected Electricity Board monitoring dashboard and field technician mobile app designed to replace fragmented transformer records with real-time GIS visibility, telemetry, and coordinated maintenance dispatch.",
+    "problem": "Distribution transformers span wide geographical zones where manual inspections and disconnected records delay fault tracking, technician assignment, and status updates.",
+    "approach": "Built a two-part platform: a React + Leaflet web dashboard for city/zone GIS monitoring, load analysis, ESP32 MQTT telemetry, and ticket dispatch, paired with a Flutter mobile app synced via REST and Server-Sent Events (SSE) for GPS navigation, field photo proof, inspection notes, and live status updates.",
+    "contribution": "Developed the web control-room UI, embedded Aedes MQTT telemetry pipeline, REST/SSE ticket synchronization server, and the Flutter field technician app.",
+    "outcome": "Delivers an end-to-end transformer monitoring and dispatch workflow—from fault alert on the web map to field inspection and live resolution on mobile—establishing the Phase I foundation for multimodal sensor fusion and ML-based fault diagnosis.",
+    "stack": ["React", "TypeScript", "Vite", "Tailwind CSS", "Leaflet", "Node.js", "Express", "Aedes MQTT", "Flutter", "Dart"]
   }
 }

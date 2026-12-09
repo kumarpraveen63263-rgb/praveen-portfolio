@@ -896,6 +896,67 @@ h3 {
   gap: var(--s4);
 }
 
+/* ── Dual device layout (web dashboard + mobile app videos) ────── */
+.project-spread__media--devices {
+  display: flex;
+  align-items: flex-end;
+  gap: var(--s3);
+}
+
+.project-spread__device {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s2);
+}
+
+.project-spread__device--landscape {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.project-spread__device--portrait {
+  flex: 0 0 auto;
+}
+
+.project-spread__device-label {
+  font: 10px var(--font-mono);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--muted);
+}
+
+.project-spread__device--landscape .project-spread__frame--landscape {
+  aspect-ratio: 16 / 9;
+}
+
+.project-spread__frame--compact {
+  width: 176px;
+  height: 352px;
+  border-radius: 30px;
+  border-width: 6px;
+  padding: 5px;
+  box-shadow: 0 24px 52px rgba(0,0,0,0.18);
+}
+
+.project-spread__frame--compact .project-spread__video,
+.project-spread__frame--compact .project-spread__poster,
+.project-spread__frame--compact .project-spread__poster-tile,
+.project-spread__frame--compact .project-spread__video-loading {
+  top: 5px;
+  left: 5px;
+  width: calc(100% - 10px);
+  height: calc(100% - 10px);
+  border-radius: 22px;
+}
+
+.project-spread__frame--compact .project-spread__poster-placeholder {
+  padding: 16px;
+}
+
+.project-spread__frame--compact .project-spread__poster-placeholder strong {
+  font-size: 15px;
+}
+
 /* ── Hardware Carousel ─────────────────────────────────────────── */
 .hw-carousel {
   display: flex;
@@ -1931,6 +1992,18 @@ h3 {
 
   .hero__portrait-frame { width: min(260px, 76vw); height: min(302px, 88vw); }
   .hero__portrait-wrap::before { width: min(260px, 76vw); height: min(302px, 88vw); }
+  .project-spread__media--devices {
+    flex-direction: column;
+    align-items: center;
+    gap: var(--s5);
+  }
+  .project-spread__device--landscape {
+    width: 100%;
+  }
+  .project-spread__frame--compact {
+    width: 220px;
+    height: 440px;
+  }
   .education__campus-image { height: 230px; }
   .schooling-block__image-link { width: min(100%, 230px); }
   .schooling-block__image { height: 100%; }
