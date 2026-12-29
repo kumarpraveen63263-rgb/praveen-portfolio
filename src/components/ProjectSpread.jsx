@@ -130,7 +130,6 @@ function ProjectSpread({ project, reverse = false }) {
     >
       {/* ── Text content ── */}
       <div className="project-spread__content">
-        <span className="project-spread__number">{project.number}</span>
         <h3 className="project-spread__title">{project.title}</h3>
 
         <p className="project-spread__story">

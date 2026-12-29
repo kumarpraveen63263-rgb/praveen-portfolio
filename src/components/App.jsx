@@ -106,6 +106,15 @@ function App() {
 
       {/* ── Navigation ── */}
       <header className="nav">
+        <nav className="nav__links" aria-label="Primary navigation">
+          <a href="#projects">Projects</a>
+          <span className="nav__sep" aria-hidden="true">·</span>
+          <a href="#experience">Experience</a>
+          <span className="nav__sep" aria-hidden="true">·</span>
+          <a href="#recognition">Achievements</a>
+          <span className="nav__sep" aria-hidden="true">·</span>
+          <a href="#contact">Contact</a>
+        </nav>
         <button
           className={`menu-button ${menuOpen ? 'is-open' : ''}`}
           onClick={() => setMenuOpen(!menuOpen)}
@@ -142,10 +151,15 @@ function App() {
               </h1>
               <p className="hero__role">App Developer · IoT Builder</p>
               <p className="hero__lede">{heroSummaryText}</p>
-              <div className="hero__actions" aria-label="Professional links">
-                <a className="project-button hero__resume-button" href="/resume.pdf" download>
-                  Download Resume <Arrow />
+              <div className="hero__actions" aria-label="Primary actions">
+                <a className="project-button hero__primary-button" href="#projects">
+                  View projects <Arrow />
                 </a>
+                <a className="project-button hero__resume-button" href="/resume.pdf" download>
+                  Download Resume
+                </a>
+              </div>
+              <div className="hero__profiles" aria-label="Profile links">
                 <a className="project-button project-button--ghost" href="https://www.linkedin.com/in/prvn" target="_blank" rel="noreferrer">LinkedIn</a>
                 <a className="project-button project-button--ghost" href="https://github.com/kumarpraveen63263-rgb" target="_blank" rel="noreferrer">GitHub</a>
                 <a className="project-button project-button--ghost" href="https://leetcode.com/u/praveen89/" target="_blank" rel="noreferrer">LeetCode</a>
@@ -161,10 +175,6 @@ function App() {
 
         {/* ══ 02 PROJECTS ══════════════════════════════════════════ */}
         <section id="projects" className="projects-section">
-          <div className="projects__header">
-            <span className="section-no">01</span>
-            <span className="label" style={{ marginBottom: 0 }}>Selected Work</span>
-          </div>
           <div className="projects__title-wrap">
             <h2 className="projects__title">PROJECTS</h2>
           </div>
@@ -574,15 +584,6 @@ function App() {
       {/* ── Footer ── */}
       <footer className="footer">
         <span>© 2026 Praveen Kumar T</span>
-        <span>AI × ECE / Portfolio</span>
-        <div className="footer__links" aria-label="Professional links">
-          <a href="/resume.pdf" download>Download Resume</a>
-          <a href="https://www.linkedin.com/in/prvn" target="_blank" rel="noreferrer">LinkedIn</a>
-          <a href="https://github.com/kumarpraveen63263-rgb" target="_blank" rel="noreferrer">GitHub</a>
-          <a href="https://leetcode.com/u/praveen89/" target="_blank" rel="noreferrer">LeetCode</a>
-          <a href="https://www.credly.com/users/praveen-kumar-t.f5fd3fb1/edit/badges/credly" target="_blank" rel="noreferrer">Credly</a>
-          <a href="#top">Back to top ↑</a>
-        </div>
       </footer>
     </div>
   );
